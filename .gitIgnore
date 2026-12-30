@@ -1,0 +1,10 @@
+# Local secrets & database config
+src/main/resources/application.properties
+
+# Maven / Eclipse / Tomcat
+target/
+.metadata/
+.settings/
+.classpath
+.project
+*.war

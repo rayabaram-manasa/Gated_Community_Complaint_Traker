@@ -61,7 +61,7 @@ src/main/
 │   ├── service/        # Service interfaces
 │   └── serviceImpl/    # AuthServiceImpl and complaint service implementations
 ├── resources/
-│   └── application.properties.example
+│   └── application.properties
 └── webapp/
     ├── index.jsp
     └── WEB-INF/views/
